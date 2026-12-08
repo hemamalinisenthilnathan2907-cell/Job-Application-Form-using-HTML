@@ -1,7 +1,7 @@
 # Job Application Form
 
 ## Project Description
-The Job Application Form is a simple web page developed using HTML5. It is designed to collect personal information, educational details, and job-related information from users who want to apply for a job.
+The Job Application Form is a simple web page developed using HTML. It is designed to collect personal information, educational details, and job-related information from users who want to apply for a job.
 
 ## Technologies Used
 - HTML
